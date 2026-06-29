@@ -1,0 +1,301 @@
+"id";"fecha";"ciudad";"producto";"categoria";"cantidad";"precio";"Venta";"Mes";"Día de semana"
+1;"2026-06-09";"Quito";"Pepsi 1L";"Bebidas";21;1,4;29,4;6;2
+2;"2026-05-28";"Quito";"Leche";"L cteos";28;1,4;39,199999999999996;5;4
+3;"2026-05-06";"Quito";"Jugo Naranja";"Bebidas";22;1,3;28,6;5;3
+4;"2026-05-09";"Quito";"Arroz 1kg";"Granos";27;1,1;29,700000000000003;5;6
+5;"2026-06-24";"Ambato";"Galletas";"Snacks";22;0,9;19,8;6;3
+6;"2026-06-24";"Ambato";"Arroz 1kg";"Granos";17;1,1;18,700000000000003;6;3
+7;"2026-05-26";"Quito";"Az£car 1kg";"Granos";3;1,2;3,5999999999999996;5;2
+8;"2026-05-18";"Guayaquil";"Cereal";"Snacks";13;2,8;36,4;5;1
+9;"2026-05-14";"Quito";"Az£car 1kg";"Granos";12;1,2;14,399999999999999;5;4
+10;"2026-06-17";"Ambato";"Coca Cola 1L";"Bebidas";5;1,5;7,5;6;3
+11;"2026-06-13";"Guayaquil";"Jam¢n";"L cteos";13;2,2;28,6;6;6
+12;"2026-06-17";"Guayaquil";"Jugo Naranja";"Bebidas";16;1,3;20,8;6;3
+13;"2026-05-06";"Quito";"Az£car 1kg";"Granos";20;1,2;24;5;3
+14;"2026-06-11";"Ambato";"Yogurt";"L cteos";20;1,1;22;6;4
+15;"2026-05-20";"Quito";"Yogurt";"L cteos";14;1,1;15,400000000000002;5;3
+16;"2026-04-28";"Ambato";"Cereal";"Snacks";2;2,8;5,6;4;2
+17;"2026-05-05";"Ambato";"Galletas";"Snacks";29;0,9;26,1;5;2
+18;"2026-05-12";"Ambato";"Jam¢n";"L cteos";12;2,2;26,400000000000002;5;2
+19;"2026-06-21";"Ambato";"Az£car 1kg";"Granos";20;1,2;24;6;7
+20;"2026-06-10";"Quito";"Galletas";"Snacks";6;0,9;5,4;6;3
+21;"2026-05-22";"Ambato";"Coca Cola 1L";"Bebidas";29;1,5;43,5;5;5
+22;"2026-05-03";"Ambato";"Arroz 1kg";"Granos";21;1,1;23,1;5;7
+23;"2026-05-21";"Quito";"Cereal";"Snacks";11;2,8;30,799999999999997;5;4
+24;"2026-06-14";"Ambato";"Arroz 1kg";"Granos";21;1,1;23,1;6;7
+25;"2026-06-19";"Quito";"Leche";"L cteos";11;1,4;15,399999999999999;6;5
+26;"2026-05-07";"Ambato";"At£n";"Enlatados";14;1,9;26,599999999999998;5;4
+27;"2026-06-23";"Guayaquil";"Agua 500ml";"Bebidas";19;0,8;15,200000000000001;6;2
+28;"2026-05-16";"Quito";"At£n";"Enlatados";26;1,9;49,4;5;6
+29;"2026-05-20";"Ambato";"Pepsi 1L";"Bebidas";24;1,4;33,599999999999994;5;3
+30;"2026-06-06";"Ambato";"Pan Integral";"Panader¡a";20;1,2;24;6;6
+31;"2026-06-06";"Quito";"Az£car 1kg";"Granos";10;1,2;12;6;6
+32;"2026-05-11";"Ambato";"Leche";"L cteos";3;1,4;4,199999999999999;5;1
+33;"2026-04-28";"Quito";"Jam¢n";"L cteos";18;2,2;39,6;4;2
+34;"2026-05-14";"Ambato";"Cereal";"Snacks";24;2,8;67,19999999999999;5;4
+35;"2026-05-10";"Guayaquil";"Jugo Naranja";"Bebidas";14;1,3;18,2;5;7
+36;"2026-05-26";"Ambato";"Leche";"L cteos";7;1,4;9,799999999999999;5;2
+37;"2026-05-19";"Quito";"Az£car 1kg";"Granos";17;1,2;20,4;5;2
+38;"2026-06-08";"Guayaquil";"Az£car 1kg";"Granos";2;1,2;2,4;6;1
+39;"2026-06-26";"Ambato";"Galletas";"Snacks";10;0,9;9;6;5
+40;"2026-05-10";"Guayaquil";"Pan Integral";"Panader¡a";5;1,2;6;5;7
+41;"2026-06-09";"Quito";"Pan Integral";"Panader¡a";27;1,2;32,4;6;2
+42;"2026-05-01";"Guayaquil";"Queso";"L cteos";23;2,5;57,5;5;5
+43;"2026-06-02";"Guayaquil";"Jugo Naranja";"Bebidas";12;1,3;15,600000000000001;6;2
+44;"2026-04-30";"Quito";"Jam¢n";"L cteos";24;2,2;52,800000000000004;4;4
+45;"2026-05-22";"Quito";"Cereal";"Snacks";10;2,8;28;5;5
+46;"2026-05-07";"Guayaquil";"Coca Cola 1L";"Bebidas";28;1,5;42;5;4
+47;"2026-05-23";"Guayaquil";"Galletas";"Snacks";4;0,9;3,6;5;6
+48;"2026-05-09";"Quito";"Coca Cola 1L";"Bebidas";25;1,5;37,5;5;6
+49;"2026-06-23";"Ambato";"Pan Blanco";"Panader¡a";20;1;20;6;2
+50;"2026-05-21";"Guayaquil";"At£n";"Enlatados";24;1,9;45,599999999999994;5;4
+51;"2026-05-19";"Quito";"Jam¢n";"L cteos";10;2,2;22;5;2
+52;"2026-05-17";"Guayaquil";"Pepsi 1L";"Bebidas";6;1,4;8,399999999999999;5;7
+53;"2026-05-16";"Ambato";"At£n";"Enlatados";23;1,9;43,699999999999996;5;6
+54;"2026-05-02";"Ambato";"Coca Cola 1L";"Bebidas";3;1,5;4,5;5;6
+55;"2026-05-25";"Guayaquil";"At£n";"Enlatados";17;1,9;32,3;5;1
+56;"2026-05-20";"Guayaquil";"Agua 500ml";"Bebidas";28;0,8;22,400000000000002;5;3
+57;"2026-06-19";"Guayaquil";"Galletas";"Snacks";2;0,9;1,8;6;5
+58;"2026-05-19";"Quito";"Yogurt";"L cteos";10;1,1;11;5;2
+59;"2026-05-26";"Guayaquil";"Jugo Naranja";"Bebidas";16;1,3;20,8;5;2
+60;"2026-05-07";"Guayaquil";"Pan Integral";"Panader¡a";9;1,2;10,799999999999999;5;4
+61;"2026-06-18";"Quito";"Coca Cola 1L";"Bebidas";20;1,5;30;6;4
+62;"2026-05-07";"Quito";"Az£car 1kg";"Granos";21;1,2;25,2;5;4
+63;"2026-06-21";"Quito";"Leche";"L cteos";13;1,4;18,2;6;7
+64;"2026-05-20";"Guayaquil";"Coca Cola 1L";"Bebidas";3;1,5;4,5;5;3
+65;"2026-05-12";"Guayaquil";"Coca Cola 1L";"Bebidas";7;1,5;10,5;5;2
+66;"2026-05-09";"Guayaquil";"Arroz 1kg";"Granos";25;1,1;27,500000000000004;5;6
+67;"2026-06-20";"Quito";"Cereal";"Snacks";26;2,8;72,8;6;6
+68;"2026-05-24";"Guayaquil";"At£n";"Enlatados";15;1,9;28,5;5;7
+69;"2026-05-06";"Guayaquil";"Pepsi 1L";"Bebidas";23;1,4;32,199999999999996;5;3
+70;"2026-05-14";"Ambato";"Pan Integral";"Panader¡a";6;1,2;7,199999999999999;5;4
+71;"2026-05-16";"Ambato";"Queso";"L cteos";25;2,5;62,5;5;6
+72;"2026-06-22";"Guayaquil";"Leche";"L cteos";19;1,4;26,599999999999998;6;1
+73;"2026-06-25";"Ambato";"Queso";"L cteos";7;2,5;17,5;6;4
+74;"2026-06-11";"Guayaquil";"Queso";"L cteos";4;2,5;10;6;4
+75;"2026-04-28";"Ambato";"Jugo Naranja";"Bebidas";24;1,3;31,200000000000003;4;2
+76;"2026-04-30";"Guayaquil";"Pan Integral";"Panader¡a";18;1,2;21,599999999999998;4;4
+77;"2026-05-05";"Guayaquil";"Pan Blanco";"Panader¡a";26;1;26;5;2
+78;"2026-05-08";"Ambato";"Pan Integral";"Panader¡a";11;1,2;13,2;5;5
+79;"2026-05-12";"Guayaquil";"Pan Integral";"Panader¡a";2;1,2;2,4;5;2
+80;"2026-04-28";"Quito";"Coca Cola 1L";"Bebidas";7;1,5;10,5;4;2
+81;"2026-05-10";"Ambato";"Galletas";"Snacks";13;0,9;11,700000000000001;5;7
+82;"2026-06-14";"Quito";"At£n";"Enlatados";22;1,9;41,8;6;7
+83;"2026-04-29";"Ambato";"Jam¢n";"L cteos";9;2,2;19,8;4;3
+84;"2026-06-07";"Ambato";"Jugo Naranja";"Bebidas";30;1,3;39;6;7
+85;"2026-05-18";"Quito";"Jugo Naranja";"Bebidas";28;1,3;36,4;5;1
+86;"2026-06-13";"Guayaquil";"Jugo Naranja";"Bebidas";7;1,3;9,1;6;6
+87;"2026-05-10";"Guayaquil";"Agua 500ml";"Bebidas";8;0,8;6,4;5;7
+88;"2026-05-29";"Ambato";"Az£car 1kg";"Granos";1;1,2;1,2;5;5
+89;"2026-05-19";"Ambato";"Arroz 1kg";"Granos";18;1,1;19,8;5;2
+90;"2026-05-18";"Quito";"Queso";"L cteos";8;2,5;20;5;1
+91;"2026-06-15";"Guayaquil";"Arroz 1kg";"Granos";5;1,1;5,5;6;1
+92;"2026-05-22";"Quito";"Coca Cola 1L";"Bebidas";8;1,5;12;5;5
+93;"2026-06-15";"Guayaquil";"Jam¢n";"L cteos";8;2,2;17,6;6;1
+94;"2026-05-15";"Quito";"Jugo Naranja";"Bebidas";10;1,3;13;5;5
+95;"2026-04-29";"Guayaquil";"Agua 500ml";"Bebidas";14;0,8;11,200000000000001;4;3
+96;"2026-06-25";"Ambato";"Pepsi 1L";"Bebidas";22;1,4;30,799999999999997;6;4
+97;"2026-06-20";"Guayaquil";"At£n";"Enlatados";16;1,9;30,4;6;6
+98;"2026-06-06";"Ambato";"Jugo Naranja";"Bebidas";15;1,3;19,5;6;6
+99;"2026-05-31";"Ambato";"At£n";"Enlatados";30;1,9;57;5;7
+100;"2026-06-24";"Guayaquil";"Agua 500ml";"Bebidas";13;0,8;10,4;6;3
+101;"2026-06-08";"Quito";"Jugo Naranja";"Bebidas";24;1,3;31,200000000000003;6;1
+102;"2026-06-21";"Guayaquil";"Galletas";"Snacks";23;0,9;20,7;6;7
+103;"2026-05-19";"Quito";"Agua 500ml";"Bebidas";16;0,8;12,8;5;2
+104;"2026-06-05";"Quito";"Galletas";"Snacks";16;0,9;14,4;6;5
+105;"2026-05-08";"Quito";"Jam¢n";"L cteos";12;2,2;26,400000000000002;5;5
+106;"2026-06-22";"Guayaquil";"Cereal";"Snacks";6;2,8;16,799999999999997;6;1
+107;"2026-06-08";"Guayaquil";"Coca Cola 1L";"Bebidas";22;1,5;33;6;1
+108;"2026-05-28";"Guayaquil";"Galletas";"Snacks";25;0,9;22,5;5;4
+109;"2026-05-20";"Ambato";"Yogurt";"L cteos";23;1,1;25,3;5;3
+110;"2026-06-17";"Ambato";"Az£car 1kg";"Granos";6;1,2;7,199999999999999;6;3
+111;"2026-06-20";"Ambato";"Az£car 1kg";"Granos";16;1,2;19,2;6;6
+112;"2026-06-01";"Guayaquil";"Yogurt";"L cteos";13;1,1;14,3;6;1
+113;"2026-06-15";"Guayaquil";"Yogurt";"L cteos";1;1,1;1,1;6;1
+114;"2026-06-20";"Quito";"At£n";"Enlatados";25;1,9;47,5;6;6
+115;"2026-06-01";"Guayaquil";"Pan Blanco";"Panader¡a";23;1;23;6;1
+116;"2026-05-12";"Quito";"Galletas";"Snacks";13;0,9;11,700000000000001;5;2
+117;"2026-06-01";"Quito";"Pan Integral";"Panader¡a";6;1,2;7,199999999999999;6;1
+118;"2026-05-14";"Ambato";"Arroz 1kg";"Granos";19;1,1;20,900000000000002;5;4
+119;"2026-06-12";"Guayaquil";"Coca Cola 1L";"Bebidas";12;1,5;18;6;5
+120;"2026-05-20";"Quito";"Leche";"L cteos";5;1,4;7;5;3
+121;"2026-06-19";"Ambato";"Pan Integral";"Panader¡a";11;1,2;13,2;6;5
+122;"2026-06-22";"Quito";"At£n";"Enlatados";14;1,9;26,599999999999998;6;1
+123;"2026-05-26";"Ambato";"Arroz 1kg";"Granos";6;1,1;6,6000000000000005;5;2
+124;"2026-05-14";"Quito";"Pepsi 1L";"Bebidas";6;1,4;8,399999999999999;5;4
+125;"2026-06-13";"Ambato";"Jugo Naranja";"Bebidas";25;1,3;32,5;6;6
+126;"2026-06-04";"Quito";"Pepsi 1L";"Bebidas";11;1,4;15,399999999999999;6;4
+127;"2026-06-25";"Ambato";"Pan Blanco";"Panader¡a";23;1;23;6;4
+128;"2026-05-22";"Ambato";"Az£car 1kg";"Granos";23;1,2;27,599999999999998;5;5
+129;"2026-06-04";"Ambato";"Coca Cola 1L";"Bebidas";11;1,5;16,5;6;4
+130;"2026-06-08";"Quito";"At£n";"Enlatados";8;1,9;15,2;6;1
+131;"2026-06-22";"Ambato";"Yogurt";"L cteos";26;1,1;28,6;6;1
+132;"2026-06-09";"Guayaquil";"Galletas";"Snacks";7;0,9;6,3;6;2
+133;"2026-06-05";"Guayaquil";"Yogurt";"L cteos";12;1,1;13,200000000000001;6;5
+134;"2026-05-24";"Guayaquil";"Arroz 1kg";"Granos";20;1,1;22;5;7
+135;"2026-05-19";"Ambato";"Jam¢n";"L cteos";9;2,2;19,8;5;2
+136;"2026-06-26";"Ambato";"Queso";"L cteos";11;2,5;27,5;6;5
+137;"2026-05-31";"Guayaquil";"Cereal";"Snacks";5;2,8;14;5;7
+138;"2026-06-05";"Ambato";"Arroz 1kg";"Granos";16;1,1;17,6;6;5
+139;"2026-04-29";"Guayaquil";"Coca Cola 1L";"Bebidas";28;1,5;42;4;3
+140;"2026-05-06";"Guayaquil";"Pan Blanco";"Panader¡a";6;1;6;5;3
+141;"2026-06-11";"Ambato";"Queso";"L cteos";20;2,5;50;6;4
+142;"2026-05-27";"Quito";"Galletas";"Snacks";15;0,9;13,5;5;3
+143;"2026-06-07";"Ambato";"Agua 500ml";"Bebidas";24;0,8;19,200000000000003;6;7
+144;"2026-05-14";"Ambato";"Leche";"L cteos";22;1,4;30,799999999999997;5;4
+145;"2026-06-20";"Quito";"Cereal";"Snacks";17;2,8;47,599999999999994;6;6
+146;"2026-05-15";"Ambato";"Pan Blanco";"Panader¡a";2;1;2;5;5
+147;"2026-06-10";"Guayaquil";"Galletas";"Snacks";23;0,9;20,7;6;3
+148;"2026-05-22";"Ambato";"Jugo Naranja";"Bebidas";27;1,3;35,1;5;5
+149;"2026-05-10";"Guayaquil";"Queso";"L cteos";12;2,5;30;5;7
+150;"2026-06-26";"Guayaquil";"Leche";"L cteos";6;1,4;8,399999999999999;6;5
+151;"2026-05-16";"Guayaquil";"Galletas";"Snacks";3;0,9;2,7;5;6
+152;"2026-05-04";"Quito";"Yogurt";"L cteos";5;1,1;5,5;5;1
+153;"2026-05-20";"Guayaquil";"Galletas";"Snacks";15;0,9;13,5;5;3
+154;"2026-05-06";"Ambato";"Az£car 1kg";"Granos";13;1,2;15,6;5;3
+155;"2026-06-18";"Guayaquil";"Jugo Naranja";"Bebidas";18;1,3;23,400000000000002;6;4
+156;"2026-05-31";"Ambato";"Cereal";"Snacks";21;2,8;58,8;5;7
+157;"2026-05-02";"Quito";"Queso";"L cteos";2;2,5;5;5;6
+158;"2026-05-12";"Quito";"Queso";"L cteos";4;2,5;10;5;2
+159;"2026-06-16";"Quito";"At£n";"Enlatados";15;1,9;28,5;6;2
+160;"2026-06-02";"Ambato";"At£n";"Enlatados";20;1,9;38;6;2
+161;"2026-05-07";"Ambato";"Cereal";"Snacks";24;2,8;67,19999999999999;5;4
+162;"2026-06-18";"Ambato";"Leche";"L cteos";10;1,4;14;6;4
+163;"2026-05-30";"Ambato";"Coca Cola 1L";"Bebidas";29;1,5;43,5;5;6
+164;"2026-06-09";"Ambato";"At£n";"Enlatados";7;1,9;13,299999999999999;6;2
+165;"2026-04-30";"Guayaquil";"Yogurt";"L cteos";26;1,1;28,6;4;4
+166;"2026-05-23";"Guayaquil";"Cereal";"Snacks";2;2,8;5,6;5;6
+167;"2026-06-10";"Ambato";"Pepsi 1L";"Bebidas";28;1,4;39,199999999999996;6;3
+168;"2026-06-13";"Ambato";"Yogurt";"L cteos";30;1,1;33;6;6
+169;"2026-05-18";"Guayaquil";"Agua 500ml";"Bebidas";15;0,8;12;5;1
+170;"2026-05-17";"Guayaquil";"Pepsi 1L";"Bebidas";28;1,4;39,199999999999996;5;7
+171;"2026-04-30";"Quito";"Arroz 1kg";"Granos";28;1,1;30,800000000000004;4;4
+172;"2026-06-05";"Guayaquil";"Jam¢n";"L cteos";2;2,2;4,4;6;5
+173;"2026-05-21";"Quito";"Galletas";"Snacks";13;0,9;11,700000000000001;5;4
+174;"2026-06-08";"Quito";"Leche";"L cteos";15;1,4;21;6;1
+175;"2026-06-14";"Quito";"Leche";"L cteos";19;1,4;26,599999999999998;6;7
+176;"2026-05-15";"Guayaquil";"Galletas";"Snacks";28;0,9;25,2;5;5
+177;"2026-06-04";"Ambato";"At£n";"Enlatados";5;1,9;9,5;6;4
+178;"2026-06-01";"Ambato";"Pan Blanco";"Panader¡a";9;1;9;6;1
+179;"2026-05-18";"Quito";"Coca Cola 1L";"Bebidas";18;1,5;27;5;1
+180;"2026-06-23";"Ambato";"Leche";"L cteos";18;1,4;25,2;6;2
+181;"2026-06-20";"Quito";"Pan Integral";"Panader¡a";2;1,2;2,4;6;6
+182;"2026-06-01";"Quito";"Queso";"L cteos";8;2,5;20;6;1
+183;"2026-06-22";"Quito";"Az£car 1kg";"Granos";6;1,2;7,199999999999999;6;1
+184;"2026-06-12";"Quito";"Jam¢n";"L cteos";9;2,2;19,8;6;5
+185;"2026-06-09";"Guayaquil";"Pepsi 1L";"Bebidas";22;1,4;30,799999999999997;6;2
+186;"2026-05-24";"Guayaquil";"Galletas";"Snacks";9;0,9;8,1;5;7
+187;"2026-06-22";"Ambato";"At£n";"Enlatados";28;1,9;53,199999999999996;6;1
+188;"2026-06-21";"Guayaquil";"Queso";"L cteos";2;2,5;5;6;7
+189;"2026-05-07";"Guayaquil";"Az£car 1kg";"Granos";29;1,2;34,8;5;4
+190;"2026-05-30";"Guayaquil";"Coca Cola 1L";"Bebidas";26;1,5;39;5;6
+191;"2026-06-21";"Guayaquil";"Pan Blanco";"Panader¡a";24;1;24;6;7
+192;"2026-06-04";"Guayaquil";"Az£car 1kg";"Granos";19;1,2;22,8;6;4
+193;"2026-06-13";"Ambato";"Jam¢n";"L cteos";5;2,2;11;6;6
+194;"2026-06-16";"Ambato";"Jam¢n";"L cteos";23;2,2;50,6;6;2
+195;"2026-05-14";"Guayaquil";"Jam¢n";"L cteos";4;2,2;8,8;5;4
+196;"2026-06-14";"Guayaquil";"Az£car 1kg";"Granos";11;1,2;13,2;6;7
+197;"2026-05-02";"Guayaquil";"Arroz 1kg";"Granos";16;1,1;17,6;5;6
+198;"2026-06-16";"Guayaquil";"Pan Integral";"Panader¡a";16;1,2;19,2;6;2
+199;"2026-04-29";"Guayaquil";"Jugo Naranja";"Bebidas";22;1,3;28,6;4;3
+200;"2026-06-09";"Ambato";"Coca Cola 1L";"Bebidas";29;1,5;43,5;6;2
+201;"2026-05-06";"Quito";"Agua 500ml";"Bebidas";17;0,8;13,600000000000001;5;3
+202;"2026-06-10";"Ambato";"Pepsi 1L";"Bebidas";26;1,4;36,4;6;3
+203;"2026-05-30";"Quito";"Leche";"L cteos";18;1,4;25,2;5;6
+204;"2026-06-21";"Guayaquil";"Queso";"L cteos";24;2,5;60;6;7
+205;"2026-05-19";"Ambato";"Jam¢n";"L cteos";11;2,2;24,200000000000003;5;2
+206;"2026-04-28";"Ambato";"Az£car 1kg";"Granos";11;1,2;13,2;4;2
+207;"2026-06-04";"Ambato";"Cereal";"Snacks";13;2,8;36,4;6;4
+208;"2026-05-31";"Ambato";"Pan Blanco";"Panader¡a";8;1;8;5;7
+209;"2026-06-24";"Ambato";"Yogurt";"L cteos";15;1,1;16,5;6;3
+210;"2026-05-26";"Quito";"Jam¢n";"L cteos";20;2,2;44;5;2
+211;"2026-05-21";"Quito";"Coca Cola 1L";"Bebidas";22;1,5;33;5;4
+212;"2026-06-20";"Ambato";"Pepsi 1L";"Bebidas";15;1,4;21;6;6
+213;"2026-06-09";"Quito";"Jam¢n";"L cteos";8;2,2;17,6;6;2
+214;"2026-06-08";"Ambato";"Galletas";"Snacks";21;0,9;18,900000000000002;6;1
+215;"2026-05-04";"Ambato";"Queso";"L cteos";20;2,5;50;5;1
+216;"2026-05-06";"Quito";"Cereal";"Snacks";14;2,8;39,199999999999996;5;3
+217;"2026-05-14";"Guayaquil";"Leche";"L cteos";22;1,4;30,799999999999997;5;4
+218;"2026-04-29";"Quito";"Pan Integral";"Panader¡a";21;1,2;25,2;4;3
+219;"2026-06-03";"Ambato";"Leche";"L cteos";27;1,4;37,8;6;3
+220;"2026-06-21";"Quito";"Az£car 1kg";"Granos";7;1,2;8,4;6;7
+221;"2026-04-29";"Quito";"Jugo Naranja";"Bebidas";1;1,3;1,3;4;3
+222;"2026-06-06";"Ambato";"Agua 500ml";"Bebidas";22;0,8;17,6;6;6
+223;"2026-06-03";"Ambato";"Galletas";"Snacks";11;0,9;9,9;6;3
+224;"2026-06-01";"Ambato";"Pan Blanco";"Panader¡a";20;1;20;6;1
+225;"2026-05-07";"Guayaquil";"Pepsi 1L";"Bebidas";23;1,4;32,199999999999996;5;4
+226;"2026-05-08";"Ambato";"Az£car 1kg";"Granos";9;1,2;10,799999999999999;5;5
+227;"2026-05-26";"Ambato";"At£n";"Enlatados";1;1,9;1,9;5;2
+228;"2026-06-02";"Ambato";"Agua 500ml";"Bebidas";7;0,8;5,6000000000000005;6;2
+229;"2026-05-07";"Guayaquil";"Cereal";"Snacks";26;2,8;72,8;5;4
+230;"2026-06-03";"Ambato";"Jugo Naranja";"Bebidas";23;1,3;29,900000000000002;6;3
+231;"2026-05-11";"Ambato";"Arroz 1kg";"Granos";10;1,1;11;5;1
+232;"2026-05-20";"Ambato";"Jugo Naranja";"Bebidas";18;1,3;23,400000000000002;5;3
+233;"2026-05-26";"Quito";"Cereal";"Snacks";24;2,8;67,19999999999999;5;2
+234;"2026-06-03";"Ambato";"Pan Blanco";"Panader¡a";24;1;24;6;3
+235;"2026-06-23";"Guayaquil";"Cereal";"Snacks";27;2,8;75,6;6;2
+236;"2026-05-12";"Ambato";"Coca Cola 1L";"Bebidas";25;1,5;37,5;5;2
+237;"2026-06-16";"Guayaquil";"Jam¢n";"L cteos";18;2,2;39,6;6;2
+238;"2026-06-26";"Quito";"Galletas";"Snacks";16;0,9;14,4;6;5
+239;"2026-05-08";"Quito";"Jugo Naranja";"Bebidas";6;1,3;7,800000000000001;5;5
+240;"2026-04-29";"Guayaquil";"Leche";"L cteos";29;1,4;40,599999999999994;4;3
+241;"2026-05-23";"Ambato";"Galletas";"Snacks";4;0,9;3,6;5;6
+242;"2026-06-10";"Ambato";"Jugo Naranja";"Bebidas";7;1,3;9,1;6;3
+243;"2026-06-17";"Ambato";"Agua 500ml";"Bebidas";13;0,8;10,4;6;3
+244;"2026-06-14";"Ambato";"At£n";"Enlatados";15;1,9;28,5;6;7
+245;"2026-06-05";"Guayaquil";"Cereal";"Snacks";8;2,8;22,4;6;5
+246;"2026-05-08";"Quito";"Az£car 1kg";"Granos";14;1,2;16,8;5;5
+247;"2026-05-18";"Ambato";"Pepsi 1L";"Bebidas";23;1,4;32,199999999999996;5;1
+248;"2026-06-18";"Ambato";"At£n";"Enlatados";28;1,9;53,199999999999996;6;4
+249;"2026-05-21";"Quito";"At£n";"Enlatados";23;1,9;43,699999999999996;5;4
+250;"2026-06-08";"Quito";"Leche";"L cteos";30;1,4;42;6;1
+251;"2026-05-30";"Guayaquil";"Yogurt";"L cteos";26;1,1;28,6;5;6
+252;"2026-05-02";"Quito";"Jugo Naranja";"Bebidas";1;1,3;1,3;5;6
+253;"2026-06-21";"Guayaquil";"Jam¢n";"L cteos";3;2,2;6,6000000000000005;6;7
+254;"2026-06-08";"Quito";"Cereal";"Snacks";26;2,8;72,8;6;1
+255;"2026-05-02";"Guayaquil";"Agua 500ml";"Bebidas";22;0,8;17,6;5;6
+256;"2026-05-01";"Ambato";"Pan Blanco";"Panader¡a";11;1;11;5;5
+257;"2026-04-28";"Guayaquil";"At£n";"Enlatados";18;1,9;34,199999999999996;4;2
+258;"2026-06-11";"Ambato";"Arroz 1kg";"Granos";6;1,1;6,6000000000000005;6;4
+259;"2026-05-26";"Ambato";"Yogurt";"L cteos";10;1,1;11;5;2
+260;"2026-06-25";"Ambato";"Arroz 1kg";"Granos";30;1,1;33;6;4
+261;"2026-05-06";"Quito";"Pan Integral";"Panader¡a";6;1,2;7,199999999999999;5;3
+262;"2026-06-09";"Guayaquil";"Agua 500ml";"Bebidas";25;0,8;20;6;2
+263;"2026-06-09";"Quito";"Arroz 1kg";"Granos";12;1,1;13,200000000000001;6;2
+264;"2026-05-30";"Ambato";"Coca Cola 1L";"Bebidas";14;1,5;21;5;6
+265;"2026-06-21";"Quito";"Az£car 1kg";"Granos";25;1,2;30;6;7
+266;"2026-05-13";"Quito";"Pan Integral";"Panader¡a";21;1,2;25,2;5;3
+267;"2026-06-22";"Guayaquil";"Queso";"L cteos";20;2,5;50;6;1
+268;"2026-06-06";"Quito";"Jugo Naranja";"Bebidas";23;1,3;29,900000000000002;6;6
+269;"2026-06-20";"Ambato";"Az£car 1kg";"Granos";17;1,2;20,4;6;6
+270;"2026-05-01";"Ambato";"Yogurt";"L cteos";12;1,1;13,200000000000001;5;5
+271;"2026-06-19";"Quito";"Queso";"L cteos";12;2,5;30;6;5
+272;"2026-05-25";"Quito";"Galletas";"Snacks";27;0,9;24,3;5;1
+273;"2026-05-27";"Guayaquil";"Az£car 1kg";"Granos";4;1,2;4,8;5;3
+274;"2026-06-09";"Quito";"Agua 500ml";"Bebidas";22;0,8;17,6;6;2
+275;"2026-06-26";"Guayaquil";"Leche";"L cteos";14;1,4;19,599999999999998;6;5
+276;"2026-05-03";"Guayaquil";"Pepsi 1L";"Bebidas";15;1,4;21;5;7
+277;"2026-06-08";"Guayaquil";"Cereal";"Snacks";3;2,8;8,399999999999999;6;1
+278;"2026-05-12";"Guayaquil";"Cereal";"Snacks";26;2,8;72,8;5;2
+279;"2026-06-07";"Quito";"Pan Integral";"Panader¡a";30;1,2;36;6;7
+280;"2026-05-13";"Ambato";"Pan Integral";"Panader¡a";13;1,2;15,6;5;3
+281;"2026-05-05";"Ambato";"At£n";"Enlatados";29;1,9;55,099999999999994;5;2
+282;"2026-05-29";"Ambato";"Leche";"L cteos";1;1,4;1,4;5;5
+283;"2026-06-14";"Ambato";"At£n";"Enlatados";14;1,9;26,599999999999998;6;7
+284;"2026-06-09";"Quito";"Az£car 1kg";"Granos";16;1,2;19,2;6;2
+285;"2026-05-08";"Guayaquil";"Coca Cola 1L";"Bebidas";30;1,5;45;5;5
+286;"2026-05-27";"Quito";"Leche";"L cteos";29;1,4;40,599999999999994;5;3
+287;"2026-05-15";"Guayaquil";"Jugo Naranja";"Bebidas";1;1,3;1,3;5;5
+288;"2026-05-12";"Guayaquil";"Jugo Naranja";"Bebidas";7;1,3;9,1;5;2
+289;"2026-06-16";"Guayaquil";"Az£car 1kg";"Granos";28;1,2;33,6;6;2
+290;"2026-05-06";"Ambato";"Az£car 1kg";"Granos";15;1,2;18;5;3
+291;"2026-05-02";"Guayaquil";"Jam¢n";"L cteos";6;2,2;13,200000000000001;5;6
+292;"2026-05-06";"Ambato";"Pan Integral";"Panader¡a";27;1,2;32,4;5;3
+293;"2026-06-11";"Guayaquil";"Jugo Naranja";"Bebidas";19;1,3;24,7;6;4
+294;"2026-06-10";"Quito";"Coca Cola 1L";"Bebidas";25;1,5;37,5;6;3
+295;"2026-06-21";"Guayaquil";"Jugo Naranja";"Bebidas";19;1,3;24,7;6;7
+296;"2026-06-10";"Guayaquil";"Coca Cola 1L";"Bebidas";28;1,5;42;6;3
+297;"2026-06-11";"Ambato";"Leche";"L cteos";15;1,4;21;6;4
+298;"2026-06-07";"Quito";"Arroz 1kg";"Granos";21;1,1;23,1;6;7
+299;"2026-05-02";"Guayaquil";"Queso";"L cteos";14;2,5;35;5;6
+300;"2026-06-26";"Ambato";"Coca Cola 1L";"Bebidas";19;1,5;28,5;6;5
